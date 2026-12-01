@@ -247,3 +247,4 @@ given the measured covariates, reliable outcomes, and no interference. In
 particular, a higher curve can reflect sampling noise, model misspecification,
 or residual/unmeasured confounding and should be checked with refutation,
 validation, and holdout evaluation.
+<img width="1906" height="905" alt="Screenshot 2026-11-22 223646" src="https://github.com/user-attachments/assets/42cd9dfc-86a2-417b-b636-b3564b2b850c" />
